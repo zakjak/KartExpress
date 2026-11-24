@@ -10,7 +10,7 @@ const Navbar = () => {
         {/* Logo */}
         <div className="relative h-12 w-24">
           <Image
-            src={"/images/app-logo-1.png"}
+            src={"/images/home-page/app-logo-1.png"}
             fill
             alt="Kart Express Logo"
             className="object-center absolute"

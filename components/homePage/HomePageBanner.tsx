@@ -11,7 +11,7 @@ const HomePageBanner = () => {
         </span>
         <h3 className="text-[30px] md:text-4xl font-black my-4 md:my-6 text-[#0F254A]">
           Your neighbourhood. <br />{" "}
-          <span className="text-[#196F79]">Delivered</span>
+          <span className="text-[#196F79]">Delivered.</span>
         </h3>
         <div className="text-xs hidden md:block">
           <span className="text-[#617084]">
@@ -47,12 +47,12 @@ const HomePageBanner = () => {
        md:h-[90%] md:w-[95%] my-6 md:my-auto "
       >
         <Image
-          src="/images/home-banner.png"
+          src="/images/home-page/home-banner.png"
           fill
           className="absolute"
           alt="Groceries, bowl of rice with plantain and turkey. beside it are avocado, lettuce, tomatoes, pineapple and a blue bag "
         />
-        <div className="absolute bottom-2 left-2 flex items-center gap-2 w-75 py-2 px-3 bg-white rounded-2xl leading-5">
+        <div className="absolute bottom-2 left-2 md:flex hidden items-center gap-2 w-75 py-2 px-3 bg-white rounded-2xl leading-5">
           <HiOutlineShoppingBag size={25} className="text-[#196F79]" />
           <div className="">
             <h2 className="font-semibold text-[#0F254A]">
