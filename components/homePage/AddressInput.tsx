@@ -10,7 +10,7 @@ const AddressInput = () => {
         <VscLocation className="text-[#196F79]" size={30} />
         <Input
           placeholder="Enter your delivery address"
-          className="flex-1 border-0 focus:ring-0!"
+          className="flex-1 border-0 focus:ring-0! "
         />
       </div>
 

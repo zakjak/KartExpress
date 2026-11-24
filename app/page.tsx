@@ -1,3 +1,4 @@
+import Clarity from "@/components/homePage/Clarity";
 import FewTabs from "@/components/homePage/FewTabs";
 import HomePageBanner from "@/components/homePage/HomePageBanner";
 import NextFavourite from "@/components/homePage/NextFavourite";
@@ -12,6 +13,7 @@ export default function Home() {
       <NextFavourite />
       <FewTabs />
       <Partnership />
+      <Clarity />
     </div>
   );
 }

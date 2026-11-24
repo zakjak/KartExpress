@@ -6,7 +6,7 @@ import { Button } from "./ui/button";
 const Navbar = () => {
   return (
     <nav className="h-20 w-full flex items-center bg-white shadow">
-      <div className="flex items-center justify-between w-[90%] mx-auto text-xs">
+      <div className="flex items-center justify-between lg:w-5xl w-[90%] mx-auto text-xs">
         {/* Logo */}
         <div className="relative h-12 w-24">
           <Image
@@ -29,7 +29,10 @@ const Navbar = () => {
           </Link>
           {/* become partner */}
           <Link href="/partnership">
-            <Button variant="outline" className="cursor-pointer">
+            <Button
+              variant="outline"
+              className="cursor-pointer text-[#0F254A] text-xs font-bold"
+            >
               Become a partner
             </Button>
           </Link>
