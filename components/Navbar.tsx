@@ -25,7 +25,10 @@ const Navbar = ({ isHomePage }: { isHomePage: boolean }) => {
           </div>
         ) : (
           <div className="flex gap-4 items-center">
-            <Link href="/partnership" className="font-bold text-[#617084]">
+            <Link
+              href="/partnership"
+              className="font-bold text-[#617084] hidden md:block"
+            >
               PARTNER SETUP
             </Link>
           </div>
@@ -38,7 +41,10 @@ const Navbar = ({ isHomePage }: { isHomePage: boolean }) => {
               Log in
             </Link>
           ) : (
-            <Link href="/" className="cursor-pointer text-[#196F79] font-bold">
+            <Link
+              href="/"
+              className="cursor-pointer text-[#196F79] font-bold hidden md:block"
+            >
               Need help?
             </Link>
           )}

@@ -26,8 +26,8 @@ const PartnershipHeader = ({
   const pageNumber = currentPage?.id ?? 1;
 
   return (
-    <div className="mt-2 flex flex-col gap-1 text-[#617084]">
-      <h1 className="text-[2.1rem] leading-9 font-bold text-[#0F254A] w-[40%] md:w-full">
+    <div className="mt-2 flex flex-col gap-1 text-[#617084] mb-5">
+      <h1 className="text-[2.1rem] leading-9 font-bold text-[#0F254A] w-[60%] md:w-full">
         {title}
       </h1>
       <span className="text-[.7rem]">{description}</span>
