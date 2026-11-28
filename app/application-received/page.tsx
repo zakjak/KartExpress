@@ -4,6 +4,7 @@ import { CiShop, CiWallet } from "react-icons/ci";
 import { FaCheck } from "react-icons/fa6";
 import { HiOutlineShieldCheck } from "react-icons/hi2";
 import { Button } from "@/components/ui/button";
+import Link from "next/link";
 
 const data = [
   {
@@ -31,7 +32,7 @@ const page = () => {
   return (
     <div className="">
       <Navbar isHomePage={true} />
-      <div className="bg-white p-4 w-[80%] mx-auto mt-4 rounded-2xl">
+      <div className="bg-white p-4 w-[80%] mx-auto mt-6 rounded-2xl border">
         <div className="flex flex-col items-center justify-center">
           <div className="bg-[#E5F6EC] text-[#178346] p-4 rounded-full">
             <FaCheck size={18} />
@@ -58,17 +59,27 @@ const page = () => {
                 {d.icon}
               </div>
               <div className="">
-                <h3 className="text-xs font-bold">{d.title}</h3>
-                <span className="text-xs">{d.description}</span>
+                <h3 className="text-xs font-bold text-[#0F254A]">{d.title}</h3>
+                <span className="text-[.6rem] text-[#617084]">
+                  {d.description}
+                </span>
               </div>
             </div>
           ))}
         </div>
         <div className="flex justify-center mt-6">
-          <Button className="bg-[#0F254A] hover:bg-blue-950 text-xs px-6 py-4">
+          <Button className="bg-[#0F254A] hover:bg-blue-950 text-xs px-6 py-4 font-bold">
             View application status
           </Button>
         </div>
+      </div>
+      <div className="flex flex-col items-center mt-5">
+        <span className="text-[.7rem] text-[#617084]">
+          You can return using your verified mobile number.
+        </span>
+        <Link href="/" className="text-[#196F79] font-bold text-[.6rem] mt-4">
+          Back to KartExpress
+        </Link>
       </div>
     </div>
   );
