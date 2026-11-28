@@ -83,7 +83,6 @@ const formSchema = z.object({
 const OperationForm = () => {
   const router = useRouter();
   const fileInputRef = useRef<HTMLInputElement>(null);
-  const [previews, setPreviews] = useState<{ file: File; url: string }[]>([]);
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: {
@@ -286,7 +285,7 @@ const OperationForm = () => {
               htmlFor="upload-items"
               className="w-full px-4 rounded-xl border-2 has-data-checked:bg-[#F1F8F7] has-data-checked:border-[#196F79]"
             >
-              <FieldContent className="">
+              <FieldContent className="p-4">
                 <div className="flex gap-2">
                   <RadioGroupItem
                     className="has-data-checked:bg-[#196F79]!"
@@ -305,7 +304,7 @@ const OperationForm = () => {
               htmlFor="manual"
               className="w-full px-4 rounded-xl border-2 has-data-checked:bg-[#F1F8F7] has-data-checked:border-[#196F79]"
             >
-              <FieldContent>
+              <FieldContent className="p-4">
                 <div className="flex gap-2">
                   <RadioGroupItem
                     className="has-data-checked:bg-[#196F79]!"

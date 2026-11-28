@@ -28,7 +28,7 @@ export const pages = [
     id: 4,
     title: "Verification & payouts",
     text: "Getting your business ready",
-    href: "verification",
+    href: "payouts",
   },
   {
     id: 5,
@@ -50,9 +50,9 @@ const SidebarComponent = () => {
       <h1 className="text-xl font-bold text-[#0F254A]">
         {"Let's grow your store."}
       </h1>
-      <div className="text-[#617084]">
-        <p className="text-sm ">A few details now.</p>
-        <p className="text-sm">A smoother start later.</p>
+      <div className="text-[#617084] mt-2">
+        <p className="text-xs">A few details now.</p>
+        <p className="text-xs">A smoother start later.</p>
       </div>
 
       <div className="flex flex-col mt-6 flex-1">
