@@ -4,7 +4,7 @@ import StepComponent from "@/components/partnership/contact/StepComponent";
 
 const page = () => {
   return (
-    <div className="flex-1 h-ful px-10 py-8">
+    <div className="flex-1 h-ful px-10 py-8 max-w-7xl mx-auto">
       <StepComponent />
       <PartnershipHeader
         title="Set your store up for smooth orders."

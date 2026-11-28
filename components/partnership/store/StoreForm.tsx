@@ -70,10 +70,18 @@ const StoreForm = () => {
       landmark: "",
     },
   });
+
+  function onSubmit(data: z.infer<typeof formSchema>) {
+    console.log(data);
+  }
+
   return (
     <div className=" ">
       <h1 className="font-bold text-[#0F254A]">Store identity</h1>
-      <form className="flex flex-col gap-10">
+      <form
+        className="flex flex-col gap-10"
+        onSubmit={form.handleSubmit(onSubmit)}
+      >
         <div className="bg-white p-6 rounded-lg border border-[#DFE6ED]">
           <FieldGroup>
             <div className="lg:grid grid-cols-3 md:gap-4 mt-4 flex flex-col gap-4">
@@ -463,7 +471,7 @@ const StoreForm = () => {
           </div>
 
           <Button
-            type="button"
+            type="submit"
             className="px-8 py-6 bg-[#0F254A] cursor-pointer hover:bg-blue-950"
           >
             Save & continue

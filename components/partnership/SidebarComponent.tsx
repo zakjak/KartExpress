@@ -3,7 +3,7 @@
 import { usePartnerPageCount } from "@/lib/store/PartnershipPageCount";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { HiOutlineShieldCheck } from "react-icons/hi";
+import { IoShieldCheckmarkOutline } from "react-icons/io5";
 
 export const pages = [
   {
@@ -84,11 +84,13 @@ const SidebarComponent = () => {
         ))}
       </div>
       <div className="bg-[#F8FAFC] px-5 py-7 rounded-2xl border border-gray-200">
-        <div className="flex items-center gap-4 text-sm font-bold">
-          <HiOutlineShieldCheck size={25} className="text-[#196F79]" />
-          <span className="text-[#0F254A]">Your progress, kept safe.</span>
+        <div className="flex items-center gap-2 text-sm font-bold">
+          <IoShieldCheckmarkOutline size={22} className="text-[#196F79]" />
+          <span className="text-[#0F254A] text-[.6rem]">
+            Your progress, kept safe.
+          </span>
         </div>
-        <div className="text-xs flex flex-col mt-3 text-[#617084] ">
+        <div className="text-[.6rem] flex flex-col mt-3 text-[#617084] ">
           <span>Save and return whenever you need.</span>
           <span>Your store goes live after review</span>
         </div>

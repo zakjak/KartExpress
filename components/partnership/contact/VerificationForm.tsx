@@ -21,13 +21,13 @@ const VerificationForm = ({ setCurrentScreen }: Props) => {
   return (
     <div className="flex-1 pl-8 pr-4 lg:py-8 max-w-7xl mx-auto">
       <StepComponent />
-
       <PartnershipHeader
         title={"Let’s confirm your number."}
         description={
           "This keeps your application connected to the right person."
         }
       />
+      const
       <div>
         <form className="mt-6 flex flex-col gap-10">
           <div className="bg-white p-6 rounded-xl">
@@ -50,7 +50,7 @@ const VerificationForm = ({ setCurrentScreen }: Props) => {
             >
               <InputOTPGroup className=" w-full flex justify-between">
                 <InputOTPSlot
-                  className="w-full h-20 border rounded-lg mr-2 text-3xl"
+                  className="w-full lg:h-20 border rounded-lg mr-2 text-3xl"
                   index={0}
                 />
                 <InputOTPSlot

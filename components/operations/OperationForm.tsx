@@ -127,7 +127,10 @@ const OperationForm = () => {
         </span>
         <div className="flex flex-col gap-4 items-center">
           {tasks.map((task) => (
-            <FieldGroup key={task.id} className="grid grid-cols-10">
+            <FieldGroup
+              key={task.id}
+              className="grid lg:grid-cols-10 grid-cols-10 mt-4"
+            >
               <Controller
                 name="tasks"
                 control={form.control}
@@ -135,7 +138,7 @@ const OperationForm = () => {
                   <Field
                     data-invalid={fieldState.invalid}
                     orientation="horizontal"
-                    className="col-span-3"
+                    className="lg:col-span-3 col-span-10"
                   >
                     <Checkbox
                       id={`form-rhf-checkbox-${task.id}`}
@@ -152,6 +155,7 @@ const OperationForm = () => {
                     />
                     <FieldLabel htmlFor={`form-rhf-checkbox-${task.id}`}>
                       {task.label}
+                      <span className="lg:hidden block">:</span>
                     </FieldLabel>
                   </Field>
                 )}
@@ -160,7 +164,7 @@ const OperationForm = () => {
                 name="startTime"
                 control={form.control}
                 render={({ field, fieldState }) => (
-                  <Field className="col-span-2">
+                  <Field className="lg:col-span-2 col-span-3">
                     <Input
                       {...field}
                       id="time-from"
@@ -180,7 +184,7 @@ const OperationForm = () => {
                 name="endTime"
                 control={form.control}
                 render={({ field, fieldState }) => (
-                  <Field className="col-span-2">
+                  <Field className="lg:col-span-2 col-span-3">
                     <Input
                       {...field}
                       id="time-to"

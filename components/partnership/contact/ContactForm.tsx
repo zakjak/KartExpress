@@ -60,6 +60,7 @@ const ContactForm = ({ onSendCode }: ContactFormProps) => {
   });
 
   const handleSubmit = async (data: z.infer<typeof formSchema>) => {
+    console.log(data);
     try {
       setLoading(true);
       setError("");

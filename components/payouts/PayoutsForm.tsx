@@ -239,7 +239,7 @@ const PayoutsForm = () => {
             what applies.
           </span>
 
-          <div className="lg:flex justify-between">
+          <div className="lg:flex gap-4">
             <div
               onClick={() => fileInputRegistrationRef.current?.click()}
               className="flex items-center gap-3 my-4 bg-[#F8FAFC] rounded-xl border border-[#DFE6ED] p-4"
@@ -301,7 +301,7 @@ const PayoutsForm = () => {
                   htmlFor="mobile-money"
                   className="w-full px-1 rounded-xl border-2 has-data-checked:bg-[#F1F8F7] has-data-checked:border-[#196F79]"
                 >
-                  <FieldContent className="py-4">
+                  <FieldContent className="py-4 cursor-pointer">
                     <div className="flex gap-2">
                       <RadioGroupItem
                         className="has-data-checked:bg-[#196F79]!"
@@ -319,7 +319,7 @@ const PayoutsForm = () => {
                   htmlFor="bank-account"
                   className="w-full px-1 rounded-xl border-2 has-data-checked:bg-[#F1F8F7] has-data-checked:border-[#196F79]"
                 >
-                  <FieldContent className="py-4">
+                  <FieldContent className="py-4 cursor-pointer">
                     <div className="flex gap-2">
                       <RadioGroupItem
                         className="has-data-checked:bg-[#196F79]!"
