@@ -1,3 +1,4 @@
+import OperationForm from "@/components/operations/OperationForm";
 import PartnershipHeader from "@/components/partnership/contact/PartnershipHeader";
 import StepComponent from "@/components/partnership/contact/StepComponent";
 
@@ -5,7 +6,11 @@ const page = () => {
   return (
     <div className="flex-1 h-ful px-10 py-8">
       <StepComponent />
-      <PartnershipHeader title="" description="" />
+      <PartnershipHeader
+        title="Set your store up for smooth orders."
+        description="Tell customers when you’re open and give riders time to collect."
+      />
+      <OperationForm />
     </div>
   );
 };
