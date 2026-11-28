@@ -58,7 +58,7 @@ const SidebarComponent = () => {
       <div className="flex flex-col mt-6 flex-1">
         {pages.map((page) => (
           <Link
-            className={`flex items-center gap-3 p-4 ${pathname === `/partnership/${page.href}` ? "bg-[#EDF5F5] rounded-xl" : ""}`}
+            className={`flex items-center gap-3 py-3 px-2 ${pathname === `/partnership/${page.href}` ? "bg-[#EDF5F5] rounded-xl" : ""}`}
             key={page.id}
             href={`/partnership/${page.href}`}
             onClick={() => updatePageNumber(page.id)}
@@ -70,12 +70,12 @@ const SidebarComponent = () => {
             </span>
             <div className="flex flex-col gap-1">
               <span
-                className={`font-bold ${pathname === `/partnership/${page.href}` ? "text-[#196F79] " : ""}`}
+                className={`font-bold text-xs ${pathname === `/partnership/${page.href}` ? "text-[#196F79] " : ""}`}
               >
                 {page.title}
               </span>
               <span
-                className={`text-xs text-[#617084] ${pathname === `/partnership/${page.href}` ? " " : ""}`}
+                className={`text-[.6rem] text-[#617084] ${pathname === `/partnership/${page.href}` ? " " : ""}`}
               >
                 {page.text}
               </span>
