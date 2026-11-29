@@ -48,8 +48,10 @@ const HomePageBanner = () => {
       >
         <Image
           src="/images/home-page/home-banner.png"
+          loading="eager"
           fill
           className="absolute"
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           alt="Groceries, bowl of rice with plantain and turkey. beside it are avocado, lettuce, tomatoes, pineapple and a blue bag "
         />
         <div className="absolute bottom-2 left-2 md:flex hidden items-center gap-2 w-75 py-2 px-3 bg-white rounded-2xl leading-5">

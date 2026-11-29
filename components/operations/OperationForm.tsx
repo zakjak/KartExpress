@@ -26,7 +26,7 @@ import { Separator } from "../ui/separator";
 import { RadioGroup, RadioGroupItem } from "../ui/radio-group";
 import { FiDatabase, FiUpload } from "react-icons/fi";
 import { useRouter } from "next/navigation";
-import { useRef, useState } from "react";
+import { useRef } from "react";
 import { FaRegFileImage, FaRegFilePdf } from "react-icons/fa6";
 import { BsFiletypeCsv } from "react-icons/bs";
 import { IoIosClose } from "react-icons/io";

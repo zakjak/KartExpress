@@ -19,6 +19,7 @@ const Footer = () => {
                   className="absolute object-cover"
                   alt="KartExpress Logo"
                   fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 />
               </div>
               <div className="flex text-xs gap-4 text-[#617084]">

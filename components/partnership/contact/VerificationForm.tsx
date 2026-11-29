@@ -113,16 +113,5 @@ const VerificationForm = ({ setCurrentScreen }: Props) => {
     </div>
   );
 };
-// className="w-full h-20 border rounded-lg mr-2 text-3xl"
-{
-  /* <InputOTPGroup className=" w-full flex justify-between "></InputOTPGroup> */
-}
-{
-  /* <InputOTP
-            maxLength={6}
-            // defaultValue="123456"
-            pattern={REGEXP_ONLY_DIGITS}
-            className=""
-          ></InputOTP> */
-}
+
 export default VerificationForm;
